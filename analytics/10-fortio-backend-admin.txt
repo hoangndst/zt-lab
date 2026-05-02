@@ -1,0 +1,68 @@
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+{"ts":1777747665.933569,"level":"warn","r":39,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":1,"run":0}
+{"ts":1777747665.933595,"level":"warn","r":38,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":0,"run":0}
+{"ts":1777747665.933602,"level":"warn","r":41,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":3,"run":0}
+{"ts":1777747665.933796,"level":"warn","r":40,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":2,"run":0}
+{"ts":1777747666.936898,"level":"warn","r":39,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":1,"run":0}
+{"ts":1777747666.937828,"level":"warn","r":41,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":3,"run":0}
+{"ts":1777747666.937955,"level":"warn","r":40,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":2,"run":0}
+{"ts":1777747666.938134,"level":"warn","r":38,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":0,"run":0}
+{"ts":1777747667.937022,"level":"warn","r":39,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":1,"run":0}
+{"ts":1777747667.937347,"level":"info","r":39,"file":"periodic.go","line":882,"msg":"T001 ended after 4.005919309s : 5 calls. qps=1.2481529492535266"}
+{"ts":1777747667.937487,"level":"warn","r":40,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":2,"run":0}
+{"ts":1777747667.937526,"level":"warn","r":41,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":3,"run":0}
+{"ts":1777747667.937589,"level":"warn","r":38,"file":"http_client.go","line":1159,"msg":"Non ok http code","code":403,"status":"HTTP/1.1 403","thread":0,"run":0}
+{"ts":1777747667.937724,"level":"info","r":40,"file":"periodic.go","line":882,"msg":"T002 ended after 4.006344132s : 5 calls. qps=1.2480205981466597"}
+{"ts":1777747667.937859,"level":"info","r":38,"file":"periodic.go","line":882,"msg":"T000 ended after 4.006472376s : 5 calls. qps=1.247980649998122"}
+{"ts":1777747667.938154,"level":"info","r":41,"file":"periodic.go","line":882,"msg":"T003 ended after 4.006781786s : 5 calls. qps=1.2478842789668205"}
+Ended after 4.006996885s : 20 calls. qps=4.9913
+{"ts":1777747667.938468,"level":"info","r":1,"file":"periodic.go","line":598,"msg":"Run ended","run":0,"elapsed":4006996885,"calls":20,"qps":4.991269165910519}
+Sleep times : count 16 avg 0.99606441 +/- 0.002375 min 0.992824341 max 0.999100852 sum 15.9370306
+Aggregated Function Time : count 20 avg 0.0039254195 +/- 0.002324 min 0.000863757 max 0.006604531 sum 0.078508391
+# range, mid point, percentile, count
+>= 0.000863757 <= 0.001 , 0.000931879 , 15.00, 3
+> 0.001 <= 0.002 , 0.0015 , 40.00, 5
+> 0.004 <= 0.005 , 0.0045 , 45.00, 1
+> 0.005 <= 0.006 , 0.0055 , 80.00, 7
+> 0.006 <= 0.00660453 , 0.00630227 , 100.00, 4
+# target 50% 0.00514286
+# target 75% 0.00585714
+# target 90% 0.00630227
+# target 99% 0.0065743
+# target 99.9% 0.00660151
+Error cases : count 20 avg 0.0039254195 +/- 0.002324 min 0.000863757 max 0.006604531 sum 0.078508391
+# range, mid point, percentile, count
+>= 0.000863757 <= 0.001 , 0.000931879 , 15.00, 3
+> 0.001 <= 0.002 , 0.0015 , 40.00, 5
+> 0.004 <= 0.005 , 0.0045 , 45.00, 1
+> 0.005 <= 0.006 , 0.0055 , 80.00, 7
+> 0.006 <= 0.00660453 , 0.00630227 , 100.00, 4
+# target 50% 0.00514286
+# target 75% 0.00585714
+# target 90% 0.00630227
+# target 99% 0.0065743
+# target 99.9% 0.00660151
+# Socket and IP used for each connection:
+[0]   5 socket used, resolved to 10.96.38.177:80, connection timing : count 5 avg 0.0008272352 +/- 0.0004606 min 0.000161559 max 0.001290847 sum 0.004136176
+[1]   5 socket used, resolved to 10.96.38.177:80, connection timing : count 5 avg 0.0007633038 +/- 0.0004249 min 0.000177903 max 0.001243239 sum 0.003816519
+[2]   5 socket used, resolved to 10.96.38.177:80, connection timing : count 5 avg 0.0009115126 +/- 0.0006171 min 0.000294603 max 0.001957641 sum 0.004557563
+[3]   5 socket used, resolved to 10.96.38.177:80, connection timing : count 5 avg 0.0006967356 +/- 0.0003466 min 0.000207732 max 0.001083818 sum 0.003483678
+Connection time histogram (s) : count 20 avg 0.0007996968 +/- 0.0004793 min 0.000161559 max 0.001957641 sum 0.015993936
+# range, mid point, percentile, count
+>= 0.000161559 <= 0.001 , 0.000580779 , 60.00, 12
+> 0.001 <= 0.00195764 , 0.00147882 , 100.00, 8
+# target 50% 0.000847556
+# target 75% 0.00135912
+# target 90% 0.00171823
+# target 99% 0.0019337
+# target 99.9% 0.00195525
+Sockets used: 20 (for perfect keepalive, would be 4)
+Uniform: false, Jitter: false, Catchup allowed: true
+IP addresses distribution:
+10.96.38.177:80: 20
+Code 403 : 20 (100.0 %)
+Response Header Sizes : count 20 avg 0 +/- 0 min 0 max 0 sum 0
+Response Body/Total Sizes : count 20 avg 139 +/- 0 min 139 max 139 sum 2780
+All done 20 calls (plus 0 warmup) 3.925 ms avg, 5.0 qps
+pod "bench-denied" deleted from zt-lab namespace

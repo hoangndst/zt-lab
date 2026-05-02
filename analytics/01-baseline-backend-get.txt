@@ -1,0 +1,18 @@
+{
+  "args": {},
+  "headers": {
+    "Accept": [
+      "*/*"
+    ],
+    "Host": [
+      "sensitive-api"
+    ],
+    "User-Agent": [
+      "curl/8.10.1"
+    ]
+  },
+  "method": "GET",
+  "origin": "10.244.3.105",
+  "url": "http://sensitive-api/get"
+}
+

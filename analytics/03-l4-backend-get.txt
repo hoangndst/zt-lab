@@ -1,0 +1,39 @@
+* Host sensitive-api:80 was resolved.
+* IPv6: (none)
+* IPv4: 10.96.38.177
+*   Trying 10.96.38.177:80...
+* Connected to sensitive-api (10.96.38.177) port 80
+* using HTTP/1.x
+> GET /get HTTP/1.1
+> Host: sensitive-api
+> User-Agent: curl/8.10.1
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Access-Control-Allow-Credentials: true
+< Access-Control-Allow-Origin: *
+< Content-Type: application/json; charset=utf-8
+< Date: Sat, 02 May 2026 18:17:04 GMT
+< Content-Length: 245
+< 
+{ [245 bytes data]
+* Connection #0 to host sensitive-api left intact
+{
+  "args": {},
+  "headers": {
+    "Accept": [
+      "*/*"
+    ],
+    "Host": [
+      "sensitive-api"
+    ],
+    "User-Agent": [
+      "curl/8.10.1"
+    ]
+  },
+  "method": "GET",
+  "origin": "10.244.3.105",
+  "url": "http://sensitive-api/get"
+}
+

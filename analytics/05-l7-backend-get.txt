@@ -1,0 +1,53 @@
+* Host sensitive-api:80 was resolved.
+* IPv6: (none)
+* IPv4: 10.96.38.177
+*   Trying 10.96.38.177:80...
+* Connected to sensitive-api (10.96.38.177) port 80
+* using HTTP/1.x
+> GET /get HTTP/1.1
+> Host: sensitive-api
+> User-Agent: curl/8.10.1
+> Accept: */*
+> 
+* Request completely sent off
+{
+  "args": {},
+  "headers": {
+    "Accept": [
+      "*/*"
+    ],
+    "Host": [
+      "sensitive-api"
+    ],
+    "User-Agent": [
+      "curl/8.10.1"
+    ],
+    "X-Envoy-Expected-Rq-Timeout-Ms": [
+      "3600000"
+    ],
+    "X-Envoy-Internal": [
+      "true"
+    ],
+    "X-Forwarded-Proto": [
+      "http"
+    ],
+    "X-Request-Id": [
+      "79a5b924-08db-4f13-a62e-7384236786c4"
+    ]
+  },
+  "method": "GET",
+  "origin": "10.244.3.116",
+  "url": "http://sensitive-api/get"
+}
+< HTTP/1.1 200 OK
+< access-control-allow-credentials: true
+< access-control-allow-origin: *
+< content-type: application/json; charset=utf-8
+< date: Sat, 02 May 2026 18:30:42 GMT
+< content-length: 475
+< x-envoy-upstream-service-time: 0
+< server: envoy
+< 
+{ [475 bytes data]
+* Connection #0 to host sensitive-api left intact
+

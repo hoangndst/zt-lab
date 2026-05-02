@@ -1,0 +1,2 @@
+l7 attacker-sa GET /anything/admin: 000
+command terminated with exit code 28

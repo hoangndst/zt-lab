@@ -1,0 +1,9 @@
+* Host sensitive-api:80 was resolved.
+* IPv6: (none)
+* IPv4: 10.96.38.177
+*   Trying 10.96.38.177:80...
+
+* ipv4 connect timeout after 5000ms, move on!
+* Failed to connect to sensitive-api port 80 after 5002 ms: Timeout was reached
+* closing connection #0
+command terminated with exit code 28

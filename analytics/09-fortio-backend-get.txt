@@ -1,0 +1,44 @@
+All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command prompt.
+If you don't see a command prompt, try pressing enter.
+{"ts":1777747660.153418,"level":"info","r":57,"file":"periodic.go","line":882,"msg":"T000 ended after 10.003214782s : 25 calls. qps=2.4991965627875485"}
+{"ts":1777747660.154350,"level":"info","r":60,"file":"periodic.go","line":882,"msg":"T003 ended after 10.004119083s : 25 calls. qps=2.498970653246471"}
+{"ts":1777747660.154741,"level":"info","r":58,"file":"periodic.go","line":882,"msg":"T001 ended after 10.004563996s : 25 calls. qps=2.498859521513925"}
+{"ts":1777747660.155049,"level":"info","r":59,"file":"periodic.go","line":882,"msg":"T002 ended after 10.004874438s : 25 calls. qps=2.498781984214243"}
+Ended after 10.004972894s : 100 calls. qps=9.995
+{"ts":1777747660.155247,"level":"info","r":1,"file":"periodic.go","line":598,"msg":"Run ended","run":0,"elapsed":10004972894,"calls":100,"qps":9.995029577738304}
+Sleep times : count 96 avg 0.41286707 +/- 0.0008515 min 0.411151411 max 0.415265596 sum 39.6352389
+Aggregated Function Time : count 100 avg 0.0031979707 +/- 0.0007616 min 0.001341707 max 0.005147998 sum 0.319797066
+# range, mid point, percentile, count
+>= 0.00134171 <= 0.002 , 0.00167085 , 3.00, 3
+> 0.002 <= 0.003 , 0.0025 , 32.00, 29
+> 0.003 <= 0.004 , 0.0035 , 88.00, 56
+> 0.004 <= 0.005 , 0.0045 , 98.00, 10
+> 0.005 <= 0.005148 , 0.005074 , 100.00, 2
+# target 50% 0.00332143
+# target 75% 0.00376786
+# target 90% 0.0042
+# target 99% 0.005074
+# target 99.9% 0.0051406
+Error cases : no data
+# Socket and IP used for each connection:
+[0]   1 socket used, resolved to 10.96.38.177:80, connection timing : count 1 avg 0.000317804 +/- 0 min 0.000317804 max 0.000317804 sum 0.000317804
+[1]   1 socket used, resolved to 10.96.38.177:80, connection timing : count 1 avg 0.000253547 +/- 0 min 0.000253547 max 0.000253547 sum 0.000253547
+[2]   1 socket used, resolved to 10.96.38.177:80, connection timing : count 1 avg 0.000200048 +/- 0 min 0.000200048 max 0.000200048 sum 0.000200048
+[3]   1 socket used, resolved to 10.96.38.177:80, connection timing : count 1 avg 0.000282401 +/- 0 min 0.000282401 max 0.000282401 sum 0.000282401
+Connection time histogram (s) : count 4 avg 0.00026345 +/- 4.31e-05 min 0.000200048 max 0.000317804 sum 0.0010538
+# range, mid point, percentile, count
+>= 0.000200048 <= 0.000317804 , 0.000258926 , 100.00, 4
+# target 50% 0.0002393
+# target 75% 0.000278552
+# target 90% 0.000302103
+# target 99% 0.000316234
+# target 99.9% 0.000317647
+Sockets used: 4 (for perfect keepalive, would be 4)
+Uniform: false, Jitter: false, Catchup allowed: true
+IP addresses distribution:
+10.96.38.177:80: 4
+Code 200 : 100 (100.0 %)
+Response Header Sizes : count 100 avg 245 +/- 0 min 245 max 245 sum 24500
+Response Body/Total Sizes : count 100 avg 698 +/- 0 min 698 max 698 sum 69800
+All done 100 calls (plus 0 warmup) 3.198 ms avg, 10.0 qps
+pod "bench" deleted from zt-lab namespace
